@@ -1,0 +1,12 @@
+Hextaticphotography/
+│
+├── index.html
+├── style.css
+├── script.js
+├── logo.svg
+└── images/
+    ├── london1.jpg
+    ├── london2.jpg
+    ├── london3.jpg
+    ├── london4.jpg
+    └── london5.jpg
